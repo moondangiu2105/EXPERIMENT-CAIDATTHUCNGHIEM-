@@ -1,4 +1,4 @@
-# Ứng dụng Học máy trong Phân loại Văn bản nguyên bản, Văn bản AI và Văn bản lai
+# Ứng dụng học máy trong Phân loại Văn bản nguyên bản, Văn bản AI và Văn bản lai
 
 > **Official Implementation** — Kho lưu trữ mã nguồn và cài đặt thực nghiệm cho báo cáo nghiên cứu bài toán phát hiện và phân loại văn bản đa lớp (3-class text classification): **Văn bản nguyên bản (Human)**, **Văn bản AI tạo sinh (AI-generated)** và **Văn bản lai (Hybrid)**.
 
